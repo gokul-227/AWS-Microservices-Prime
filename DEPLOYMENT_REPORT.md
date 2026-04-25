@@ -1,15 +1,15 @@
-# 📊 Deployment & Validation Report
+# Deployment & Validation Report
 
 This document provides evidence of the successful deployment and functional verification of the Prime Microservice.
 
-## 🔗 Live Service Information
+## Live Service Information
 - **Base API URL**: `https://e5klha8r1e.execute-api.us-east-1.amazonaws.com`
 - **Region**: `us-east-1` (N. Virginia)
 - **Deployment Type**: Docker-based Lambda in a Private VPC with NAT Gateway.
 
 ---
 
-## 🧪 Functional Test Results
+## Functional Test Results
 
 ### 1. Primes Generation Endpoint (`/primes`)
 **Request:** `GET /primes?start=1&end=15`
@@ -23,7 +23,7 @@ This document provides evidence of the successful deployment and functional veri
   "timestamp": "2026-04-25T14:58:10.123456"
 }
 ```
-**Status**: ✅ Passed (200 OK)
+**Status**: Passed (200 OK)
 
 ### 2. History Retrieval Endpoint (`/history`)
 **Request:** `GET /history`
@@ -46,11 +46,11 @@ This document provides evidence of the successful deployment and functional veri
   }
 ]
 ```
-**Status**: ✅ Passed (200 OK)
+**Status**: Passed (200 OK)
 
 ---
 
-## 🏗️ Deployed Cloud Resources
+## Deployed Cloud Resources
 The following resources were provisioned using Terraform and are currently active:
 
 | Resource Type | Resource Name / ID | Purpose |
@@ -65,7 +65,7 @@ The following resources were provisioned using Terraform and are currently activ
 
 ---
 
-## 📜 Execution Logs (CloudWatch)
+## Execution Logs (CloudWatch)
 Sample of recent successful execution logs:
 ```text
 2026-04-25T14:49:13.489+00:00  START RequestId: 3ebac537-25c8-47d0-8e1a-d38f6d434889 Version: $LATEST
@@ -77,7 +77,7 @@ Sample of recent successful execution logs:
 
 ---
 
-## 📂 Database State (Render.com PostgreSQL)
+## Database State (Render.com PostgreSQL)
 The service is connected to:
 `postgresql://mypostgresdb:B2NQlRUI8LkMUwbIS6qRtJZffqLxUwcY@dpg-d7mc3kt7vvec738huo1g-a.virginia-postgres.render.com/mypostgresdb_smak`
 

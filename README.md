@@ -1,6 +1,6 @@
-# 🔢 Prime Generation Microservice (Docker-based AWS Lambda)
+# Prime Generation Microservice (Docker-based AWS Lambda)
 
-## 📌 Executive Summary (For Non-Technical Readers)
+## Executive Summary (For Non-Technical Readers)
 **What is this?**  
 Imagine you need a specialized calculator that finds "prime numbers" (numbers like 2, 3, 5, 7 that can't be divided by anything else). This project is a digital version of that calculator.
 
@@ -20,27 +20,27 @@ Imagine you need a specialized calculator that finds "prime numbers" (numbers li
 Here is how the project files are organized:
 ```text
 prime-microservice/
-├── app/                  # 🧠 The Brain: Contains the actual logic and code
+├── app/                  # The Brain: Contains the actual logic and code
 │   ├── main.py           # The "Front Desk": Handles incoming requests
 │   ├── prime.py          # The "Calculator": The math logic for finding primes
 │   ├── db.py             # The "Filing Clerk": Communicates with the database
 │   ├── models.py         # The "Blueprint": Defines what the data looks like
 │   └── requirements.txt  # The "Shopping List": External tools the code needs
-├── docker/               # 📦 The Package: Instructions for building the container
+├── docker/               # The Package: Instructions for building the container
 │   └── Dockerfile        # The recipe for creating the "container" environment
-├── terraform/            # 🏗️ The Construction Site: Instructions for building the AWS cloud
+├── terraform/            # The Construction Site: Instructions for building the AWS cloud
 │   ├── vpc.tf            # Sets up the private network
 │   ├── lambda.tf         # Sets up the serverless computer
 │   └── ...               # Other cloud components (security, roles, etc.)
-├── scripts/              # ⚡ The Shortcuts: Automation scripts for easy setup
+├── scripts/              # The Shortcuts: Automation scripts for easy setup
 │   └── deploy.sh         # One-click command to build and launch everything
-├── DEPLOYMENT_REPORT.md  # ✅ The Receipt: Proof that everything is working
-└── README.md             # 📖 The Manual: You are here!
+├── DEPLOYMENT_REPORT.md  # The Receipt: Proof that everything is working
+└── README.md             # The Manual: You are here!
 ```
 
 ---
 
-## 🏗️ Technical Architecture
+## Technical Architecture
 
 ```mermaid
 graph TD
@@ -66,7 +66,7 @@ graph TD
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 - **Programming Language**: Python 3.11
 - **Web Framework**: FastAPI (Modern, high-performance web framework)
 - **Containerization**: Docker (Packaging for consistent environments)
@@ -76,14 +76,14 @@ graph TD
 
 ---
 
-## 📋 Prerequisites
+## Prerequisites
 1. **Docker Desktop**: To package the application.
 2. **AWS CLI**: To communicate with your Amazon account.
 3. **Terraform**: To build the cloud infrastructure.
 
 ---
 
-## 🚀 How to Launch and Test
+## How to Launch and Test
 
 ### 1. Launch everything
 Run this single command to build the container and deploy it to the cloud:
@@ -107,7 +107,7 @@ curl -X GET "<URL>/history"
 
 ---
 
-## 🧹 Cleanup (Stop Charges)
+## Cleanup (Stop Charges)
 To remove all cloud resources and stop any costs:
 ```bash
 cd terraform
@@ -116,5 +116,5 @@ terraform destroy -auto-approve
 
 ---
 
-## 📊 Validation
+## Validation
 For proof of deployment, detailed logs, and a list of all active cloud resources, see the **[Deployment Report](./DEPLOYMENT_REPORT.md)**.
